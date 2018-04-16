@@ -1,16 +1,3 @@
-author: 章严
-title: alpha 和 alphat 的计算
-categories:
-  - OpenFOAM
-  - 代码分析
-tags:
-  - alpha计算
-  - 热物理库  
-typora-root-url: ..
-typora-copy-images-to: ..\album
-mathjax: true
-date: 2018-03-15 22:38:01
----
 alpha 和 alphat 的计算
 <!--more-->
 # 背景知识
